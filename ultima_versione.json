@@ -1,9 +1,16 @@
 {
-	"version": "3.1.0 DEMO",
-	"title": "Goddark e i Dildi - Aggiornamento 3.1.0 DEMO",
-	"date": "2026-11-26",
-	"download_url": "https://drive.google.com/file/d/12GLGaWAbSE0CXZD2O_m_IqNF7L3nwWLx/view?usp=sharing",
+	"version": "3.1.3 BETA",
+	"title": "Goddark e i Dildi - Aggiornamento 3.1.3 BETA",
+	"date": "2026-12-02",
+	"download_url": "https://drive.google.com/file/d/1wQZXZBrS3f3LoxIQIYcdG6kjH-H3NRdI/view?usp=sharing",
 	"notes": [
-		"Nuovi contenuti in arrivo (questo aggiornamento e la prima parte)",
+		"SPEEDRUN: timer sempre visibile dal Livello 1 alla fine, si attiva nel PC di Goddark (app Livelli). Se esci la run riprende da dove eri.",
+		"HARDCORE: muori una volta (anche cadendo nel vuoto) e si ricomincia dal Livello 1. Si può unire alla speedrun.",
+		"Nelle run i codici segreti sono spenti (classifica ufficiale); con TRUCCHI ATTIVI funzionano e il tempo va nella classifica non ufficiale.",
+		"CLASSIFICHE VERE: speedrun con un solo tempo totale per run (Normale e Hardcore), tempo di gioco, monete e trofei, anche solo tra amici.",
+		"NICKNAME del gioco: dopo il login con Discord scegli il nome che vedono gli altri e che appare nelle classifiche.",
+		"AMICI DEL GIOCO: cerchi un giocatore per nickname, mandi la richiesta e vedi ore di gioco, trofei e monete dei tuoi amici.",
+		"Livello 1: i dildi nascono solo dove si arriva e gli ultimi si vedono attraverso i muri. Livello 2: niente più dildi rimasti sullo schermo né desktop finto dopo Minos.",
+		"Risolto: l'aggiornamento da Google Drive a volte non si installava. Nuovo AggiornaGoddark.bat per aggiornare il gioco senza aprirlo."
 	]
 }
