@@ -1,16 +1,28 @@
 {
-	"version": "3.1.3 BETA",
-	"title": "Goddark e i Dildi - Aggiornamento 3.1.3 BETA",
-	"date": "2026-12-02",
-	"download_url": "https://drive.google.com/file/d/1wQZXZBrS3f3LoxIQIYcdG6kjH-H3NRdI/view?usp=sharing",
-	"notes": [
-		"SPEEDRUN: timer sempre visibile dal Livello 1 alla fine, si attiva nel PC di Goddark (app Livelli). Se esci la run riprende da dove eri.",
-		"HARDCORE: muori una volta (anche cadendo nel vuoto) e si ricomincia dal Livello 1. Si può unire alla speedrun.",
-		"Nelle run i codici segreti sono spenti (classifica ufficiale); con TRUCCHI ATTIVI funzionano e il tempo va nella classifica non ufficiale.",
-		"CLASSIFICHE VERE: speedrun con un solo tempo totale per run (Normale e Hardcore), tempo di gioco, monete e trofei, anche solo tra amici.",
-		"NICKNAME del gioco: dopo il login con Discord scegli il nome che vedono gli altri e che appare nelle classifiche.",
-		"AMICI DEL GIOCO: cerchi un giocatore per nickname, mandi la richiesta e vedi ore di gioco, trofei e monete dei tuoi amici.",
-		"Livello 1: i dildi nascono solo dove si arriva e gli ultimi si vedono attraverso i muri. Livello 2: niente più dildi rimasti sullo schermo né desktop finto dopo Minos.",
-		"Risolto: l'aggiornamento da Google Drive a volte non si installava. Nuovo AggiornaGoddark.bat per aggiornare il gioco senza aprirlo."
-	]
+  "version": "3.1.4 BETA",
+  "title": "Goddark e i Dildi - Aggiornamento 3.1.4 BETA",
+  "date": "2026-12-03",
+  "download_url": "https://drive.google.com/file/d/1G9ZmD0PehiQh5smH1ulRyPNwBafFJjNr/view?usp=sharing",
+  "notes": [
+	"AMICI DEL GIOCO: foto profilo (17 avatar del gioco o automatica da Discord), stato in tempo reale (cosa stanno facendo), pulsante Unisciti e CHAT tra amici con i messaggi non letti.",
+	"FACCENDE DI CASA rifatte: oggetti sui mobili veri, passi in ordine (frigo, acqua, pasta, tavola), quello che fai resta in casa, nuova faccenda 'lava i piatti' e la mamma commenta con humor nero.",
+	"Livello 1: freccia degli ultimi dildi più piccola e precisa, sparisce a fine livello; niente più dildi incastrati nel bagno.",
+	"Livello 3: la spesa si mette nel frigo stando davanti al frigo. Livello 5: niente jingle fortissimo all'ingresso, il primo colpo fa volare il casco del Gino, Fast parla del meeting di ieri.",
+	"Livello 3: il documento ha 15 posti in tutta la casa, tutti appoggiati bene (risolto quello sopra il frigo).",
+	"Partenza per Modena: prima prendi le CHIAVI vicino alla mamma senza svegliarla; in casa il rumore conta molto di più; la mamma esce dalla porta o dal garage, non dai muri.",
+	"Autostrada A1: il traffico cambia corsia e mette prima la freccia.",
+	"Multiplayer: l'esplosione del Dildo Galattico si vede anche dagli altri; premendo T non si scrive più una t nella chat.",
+	"Salvataggi: dev mode tolta dal gioco esportato; restano sbloccati solo i livelli e le armi raggiunti davvero.",
+	"Pistola Creatrice: Uomo Tettone e Minos Prime, uguali per tutti nel multiplayer",
+	"Camion della nettezza urbana: scritte e retro rifatti, colore, RGB e LED sotto",
+	"Voci dei boss: tanti The J / Minos parlano insieme; risolte le onde di Minos che restavano ferme",
+	"Barra di ricarica dentro il riquadro dell'arma",
+	"Pistola Creatrice: i boss possono picchiarsi tra di loro (o tutti contro tutti)",
+    "Foto profilo degli amici centrate e dentro il cerchio",
+    "Foto degli amici offline: non si vede più la lettera iniziale dietro la foto.",
+    "Monete: nel multiplayer i boss della Pistola Creatrice non danno più monete (si farmavano centinaia di migliaia di monete).",
+    "Armi: risolte le armi duplicate (Spada Galattica doppia se era nell'armadio di camera); l'armadio non tiene più due copie della stessa arma.",
+    "Livello 5: Bruno il capocantiere ora fa sentire il suo JUDGEMENT! prima di parlare.",
+    "Livello 5, a casa: i dildi si rimettono a posto premendo E sul sacco, e si va a dormire premendo E sul letto vero (non più in un punto vuoto)."
+  ]
 }
