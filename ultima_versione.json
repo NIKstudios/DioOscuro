@@ -1,20 +1,23 @@
 {
-  "version": "3.1.5 BETA",
-  "title": "Goddark e i Dildi - Aggiornamento 3.1.5 BETA",
-  "date": "2026-12-03",
-  "download_url": "https://drive.google.com/file/d/1JcRgLj77W9NSQx4NCNsiqkdvMJVdZMEQ/view?usp=sharing",
-  "notes": [
-	"Minos Prime: una sola barra da 5000; a 2500 dice WEAK, diventa più veloce e attacca due volte insieme. JUDGEMENT toglie il 33% della vita massima ed è più grande del 33%.",
-	"THY END IS NOW: per qualche secondo lo scatto è più veloce e si ricarica quasi subito, così puoi schivare Minosse.",
-	"Livelli 3D: salto e doppio salto arrivano sempre all'altezza massima.",
-	"Livello 8, castello: più anime nelle stanze, agguati quando prendi gli oggetti importanti e i Guardiani del Portone prima dell'arena di Minosse.",
-	"Armadio di camera come Minecraft: clic sinistro prende o posa tutto, clic destro posa uno alla volta, e puoi trascinare. Niente più suono e caselle che lampeggiano.",
-	"Casa: le monete si aggiornano subito dopo gli ordini su Goddy Zone.",
-	"Banco dei potenziamenti: lampada da lavoro snodata con luce vera al posto della scritta che galleggiava.",
-	"Garage: pannelli esagonali con interruttore (spenti / accesi), niente lampade a penzolo, niente scritta GODDY GARAGE e niente pallino rosso sul muro.",
-	"Icone degli oggetti: niente più lampi di colori strani e rumore quando prendi o sposti gli oggetti. Tutte le lattine centrate.",
-	"Grafica Ultra: ombre nitide sulle colline, morbide (non pixelate) con le ombre lontane, e le luci non passano più attraverso i muri.",
-	"Aggiornamento automatico: la barra si vede sempre, non va all'indietro né in negativo oltre i 2 GB, e mostra il peso vero.",
-    "Zaino di Minosse: se avevi già i 6 slot in più non te ne dà altri 6."
-  ]
+	"version": "3.1.6 BETA",
+	"title": "Goddark e i Dildi - Aggiornamento 3.1.6 BETA",
+	"date": "2026-12-11",
+	"download_url": "https://drive.google.com/file/d/1UFwvTqN7hlLQagUXaDRGBSz-lGNJ6JGY/view?usp=drive_link",
+	"notes": [
+		"Goddy Zone: gli ordini con numeri enormi (anche miliardi di pezzi) non bloccano più il gioco.",
+		"Goddy Zone: le armi si sbloccano man mano che le trovi nella storia; a gioco finito si sbloccano tutte quelle rimaste. Il Dildo Revolver si può comprare, ma costa 400.000.",
+		"Casse munizioni: ogni cassa, anche la comune, ricarica TUTTE le armi del gioco (Dildo Galattico e armi extra compresi) più granate e siringhe; più è rara, più ne dà. La ricarica totale non svuota più il Dildo Galattico.",
+		"Le munizioni comprate valgono in tutti i livelli, anche in quelli con armi proprie.",
+		"Granate: niente più ricarica a tempo, ne hai al massimo 6 e si ricomprano al Goddy Zone.",
+		"Livello 10: dopo alcune fasi, finiti i nemici, trovi a terra nuove armi (lanciacazzi, Dildo Fontanella, granata fulmine, zaino +6 slot, lanciagranate, Dildo Revolver, granata discoteca, pistole gemelle, Dildo Cecchino, Dildo a Pompa). Goddark le commenta e si sbloccano anche nel Goddy Zone e nell'Arsenale.",
+		"Casa: le faccende della mamma capitano più o meno una volta su tre, non più sempre.",
+		"Mamma: grande come deve essere e con i piedi a terra (prima era sottoterra), in casa, nel livello 1 e nel livello 5. Nella caccia non diventa più piccola e non sta più sempre in garage.",
+		"Caccia in casa: mamma e Fabio non sprofondano più nel pavimento quando li attacchi.",
+		"Botola: tirando il tappeto è Goddark a seguirlo, non si muove più da solo. Uscendo nel bosco si vede la botola vera (collare, pozzo e scala), non solo il tappo che galleggia.",
+		"Camera: l'albero di Natale si sente di più, le piante non galleggiano, niente luce dello specchio che passa attraverso il muro. Sveglia e comodino decorati in tutte le mappe.",
+		"Neve: cade dritta e leggera da una quota fissa su tutta la mappa, senza vortici e senza fiocchi fermi in cielo. Niente più neve dentro casa.",
+		"Quartiere: cespugli dietro le case dal lato della camera, fino alle colline in fondo, e i due tunnel ai lati della strada anche nella casa.",
+		"Bagno: al posto della vecchia finestra-acquario c'è un pensile con i prodotti; la mamma non ti fa più pulire quella finestra.",
+		"Opzioni: la scelta della lingua si apre sopra il menu delle opzioni (prima finiva sotto e non si vedeva)."
+	]
 }
