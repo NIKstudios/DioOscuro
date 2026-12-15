@@ -1,26 +1,10 @@
 {
-	"version": "3.1.7 BETA",
-	"title": "Goddark e i Dildi - Aggiornamento 3.1.7 BETA",
+	"version": "3.1.8 BETA",
+	"title": "Goddark e i Dildi - Aggiornamento 3.1.8 BETA",
 	"date": "2026-12-14",
-	"download_url": "https://drive.google.com/file/d/1jx0jiB9YoHlcjixRYbShXeNqbsl-Aj4E/view?usp=sharing",
+	"download_url": "https://drive.google.com/file/d/16KvC8YLQxFW-7tUqwNEik6n3Z6BDEh-8/view?usp=sharing",
 	"notes": [
-		"Finale Senza Tetto: nuova cutscene con Goddark che vive sotto il ponte della tangenziale, tra macchine che passano sopra, pioggia, il fuoco nel bidone e i suoi dildi colorati. Alla fine si sblocca il Dildo Boomerang.",
-		"Dildo Boomerang rifatto: nuovo aspetto da dildo piegato ad arco, si rilancia subito appena torna in mano e si ottiene solo col finale Senza Tetto.",
-		"Armi VIP: 10 armi segrete che si sbloccano finendo il gioco (Laser, Nucleare, Tesla, Drago, Meteora, Railgun, Sciame, Sonico, Sanguisuga e Tornado), fortissime, con modelli animati, suoni e ricariche proprie. In Creativa hanno la scheda 👑 VIP, anche in multiplayer.",
-		"Nuovi trofei: Clientela VIP, Fusione del Nocciolo, Su Misura e Arma da Maestro. A gioco finito i nomi dei trofei nascosti diventano visibili.",
-		"Arsenale: potenziamenti fino al livello 10 e nuovi Potenziamenti Unici diversi per ogni arma e granata. La pagina non esce più dallo schermo.",
-		"Goddy Zone: nell'Arsenale Nero si vendono solo Dildo Revolver, Dildo a Pompa, Dildo Cecchino (6.500 monete, 950 danni) e Lanciagranate (7.500 monete, 500 danni ad area). Le granate hanno una scheda tutta loro con prezzi a pezzo.",
-		"Granate e siringhe: niente più ricariche infinite, si consumano e si ricomprano al Goddy Zone.",
-		"Munizioni sistemate: le casse ricaricano tutte le armi, le munizioni comprate si sommano anche oltre il massimo e non spariscono più uscendo di casa.",
-		"Livello 10: la Mega Scalinata è lunga il doppio, con 4 atti, scale rotte, lastre che crollano, laser e blocchi che galleggiano, e una statua del Tettone di quasi 30 metri.",
-		"Livello 10: nuove missioni extra, stanze sistemate e più belle, un pianeta verde nel cielo e stage più grandi con canzoni nuove.",
-		"Livello 10: i dialoghi vanno avanti solo col tasto destro del mouse. Saltando o sparando non perdi più le battute.",
-		"Stamina: lo scatto della Spada Galattica consuma stamina di continuo. Quando la barra arriva a zero lampeggia e aspetta 2,5 secondi prima di ricaricarsi.",
-		"Nemici e boss colpiti: il lampo bianco fortissimo è diventato un lampo breve e leggero.",
-		"Grafica: città definita fino all'orizzonte, FSR 2 in Ultra, filtro anisotropico, ombre visibili da lontano e nuove insegne 3D in rilievo al posto delle scritte piatte.",
-		"Natale: neve più leggera che non entra più nelle stanze chiuse, inventario e menu natalizi.",
-		"Volume musica e Volume Master ora sono separati davvero, e c'è la nuova classifica del Danno Totale.",
-		"Inventario rifatto, nuovi nemici che crescono con te, Lancer il vicino nuovo e, dopo ogni livello, si torna a casa a scegliere il prossimo dal PC.",
-		"Multiplayer: nuova mappa Casa di Goddark e link per invitare gli amici."
+		"Storia: finito un livello si passa da soli al livello successivo con tutte le cutscene, senza tornare a casa ogni volta.",
+		""
 	]
 }
