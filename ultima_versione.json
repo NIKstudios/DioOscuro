@@ -1,9 +1,18 @@
 {
-	"version": "3.2.3 BETA",
-	"title": "Goddark e i Dildi - Aggiornamento 3.2.3 BETA",
-	"date": "2026-12-22",
-	"download_url": "https://drive.google.com/file/d/1FbELzMBQmL0zFL6ovMFtJ-gWT1BjVa87/view?usp=drive_link",
+	"version": "3.2.4 BETA",
+	"title": "Goddark e i Dildi - Aggiornamento 3.2.4 BETA",
+	"date": "2026-12-26",
+	"download_url": "https://drive.google.com/file/d/1AwgiDNQIkc9LKK4wEHQkGt2icp52corY/view?usp=sharing",
 	"notes": [
-		"patch Update.",
+		"AVVISO: nelle partite online di Sopravvivenza il collegamento cambia da solo circa ogni ora. Non è ancora stato testato tra PC diversi via internet: potrebbero esserci blocchi o disconnessioni.",
+		"Nuova modalità Sopravvivenza (beta sperimentale): ondate infinite, da 1 a 8 giocatori, con un boss ogni 5 round.",
+		"Nuova mappa Città Antica: nove zone da aprire con i punti.",
+		"Sopravvivenza: 6 slot per tre armi, granate e due bibite curative. L'arma sostituita cade a terra e può prenderla un compagno.",
+		"Sopravvivenza: le munizioni si pagano in base ai colpi mancanti e i prezzi salgono con i round.",
+		"Classifiche online della Sopravvivenza, Singolo e Squadre: serve l'account Discord, le partite con i trucchi non contano.",
+		"Schermata multiplayer rifatta: \"Crea partita\" ed \"Entra in una partita\".",
+		"Casa: Goddark a volte si assegna da solo le faccende.",
+		"Corretto: il Livello 10 restava bloccato dopo aver finito il Livello 9.",
+		"Corretto: con un'arma in mano alcune scene non si saltavano con il clic sinistro."
 	]
 }
