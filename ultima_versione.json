@@ -1,20 +1,21 @@
 {
-	"version": "3.2.6",
-	"title": "Goddark e i Dildi - Aggiornamento 3.2.6",
-	"date": "2026-12-27",
-	"download_url": "https://drive.google.com/file/d/1TghjbthLTUd4Nv5HjOX2ReQVb298nxzm/view?usp=sharing",
+	"version": "3.2.7",
+	"title": "Goddark e i Dildi - Aggiornamento 3.2.7",
+	"date": "2026-12-29",
+	"download_url": "https://drive.google.com/file/d/17pV5peM1zQs2wurKvH94KmgGZvAeo2wf/view?usp=sharing",
 	"notes": [
-		"Per giocare online tutti devono avere la versione 3.2.6.",
-		"Il gioco esce dalla beta. Restano beta Sopravvivenza, Deathmatch e mod.",
-		"Deathmatch (beta): Rossi contro Blu, fino a 8 giocatori, cinque mappe.",
-		"Deathmatch: quattro kit, dodici stili pronti e da 1 a 20 vite per round.",
-		"Mod: ora anche nella storia, in Sopravvivenza e nel Deathmatch.",
-		"Mod: i livelli finiti con le mod non sbloccano il successivo.",
-		"Editor mod: animazioni, interfacce e import da Blockbench.",
-		"Modena più curata, e Fast si nasconde ogni volta in un punto diverso.",
-		"Spade: danno triplo ai boss finali e colpi più lunghi.",
-		"Dildo Cecchino: ora si ricarica, massimo 10 colpi.",
-		"Creativa: nuova Macchina Sportiva a 4 posti con derapata.",
-		"Sopravvivenza: da soli, la pausa ferma tutto."
+		"Per giocare online tutti devono avere la versione 3.2.7.",
+		"Sopravvivenza: ora in beta, con quattro mappe e sei Monster nuove.",
+		"Sopravvivenza: Boost estremi, Ondate estreme e trofeo diamante al round 100.",
+		"Deathmatch: quattro mappe e quattro kit nuovi, ognuno con la sua abilità.",
+		"Deathmatch: barriera di squadra alla partenza e kit che resta tra un round e l'altro.",
+		"Deathmatch: la velocità con le bibite ora dipende dal kit.",
+		"Sei armi VIP leggendarie. Suoni nuovi per Dildo a Pompa e Lanciagranate.",
+		"Storia: riserva di munizioni infinita e tutorial dei boss rimossi.",
+		"Livello 10: i progressi si salvano per sezione.",
+		"Editor mod: mappe per Sopravvivenza e Deathmatch, con regole e kit propri.",
+		"Editor mod: veicoli e Pista di Collaudo, armi da corpo a corpo e nuove animazioni.",
+		"Classifica Sopravvivenza: conta prima il round, poi i punti.",
+		"Corretti la mira in scivolata, le notifiche bloccate e il percorso del Livello 9."
 	]
 }
